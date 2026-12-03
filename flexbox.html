@@ -1,0 +1,94 @@
+<html>
+<head>
+<style>
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background-color: lightgray;
+  padding: 10px;
+}
+.item {
+  background-color: skyblue;
+  padding: 20px;
+}
+.item2 {
+  order: -1;
+}
+.item3 {
+  flex-grow: 2;
+}
+
+.column-container {
+  display: flex;
+  flex-direction: column;
+  background-color: lightgray;
+  gap: 10px;
+  padding: 10px;
+}
+
+.wrap-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 300px;
+  background-color: lightgray;
+  gap: 5px;
+}
+.wrap-item {
+  width: 100px;
+  box-sizing: border-box;
+  background-color: lightgreen;
+  padding: 10px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  padding: 10px;
+  background-color: lightgray;
+}
+.grid-item {
+  background-color: steelblue;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+<h2>Flexbox Container and Items (row)</h2>
+<div class="container">
+  <div class="item">Item 1</div>
+  <div class="item item2">Item 2 (order: -1, shown first)</div>
+  <div class="item item3">Item 3 (flex-grow: 2)</div>
+</div>
+
+<h2>Flex Direction Column</h2>
+<div class="column-container">
+  <div class="item">Item A</div>
+  <div class="item">Item B</div>
+  <div class="item">Item C</div>
+</div>
+
+<h2>Flex Wrap</h2>
+<div class="wrap-container">
+  <div class="wrap-item">Item 1</div>
+  <div class="wrap-item">Item 2</div>
+  <div class="wrap-item">Item 3</div>
+  <div class="wrap-item">Item 4</div>
+</div>
+
+<h2>CSS Grid (bonus, rows and columns)</h2>
+<div class="grid-container">
+  <div class="grid-item">Box 1</div>
+  <div class="grid-item">Box 2</div>
+  <div class="grid-item">Box 3</div>
+  <div class="grid-item">Box 4</div>
+  <div class="grid-item">Box 5</div>
+  <div class="grid-item">Box 6</div>
+</div>
+</body>
+</html>
