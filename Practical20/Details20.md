@@ -1,3 +1,17 @@
-The HTML document begins with the DOCTYPE declaration and contains the language attribute, UTF-8 character encoding, viewport information and title ABC College Website. Internal CSS is included inside the style tag to control the appearance of different webpage elements. The body selector sets Arial as the font, removes the default margin and padding, and applies a light background colour. The header selector gives the header a dark blue background, white text, centre alignment and padding. The navigation bar uses a blue background with centre-aligned links. The nav a selector removes the default underline, changes the link colour to white, adds spacing between links and makes the text bold. The nav a:hover selector changes the link colour to yellow when the user moves the pointer over it.
+Title: ABC College Website Using CSS
 
-The main content is divided into separate sections using the container class. Each container occupies 85% of the available width, is centred using margin: 30px auto, and has a white background with padding. The h2 selector changes the colour of section headings to dark blue and centres them. The paragraph selector changes the text colour, increases line spacing and centres the text. The image selector displays images as block elements, sets their width to 60% and height to 250 pixels, and uses object-fit: cover to fit the image into its area. The button selector styles the Contact College button with a blue background, white text and suitable spacing. The footer uses a dark blue background with white text. A media query for screens up to 600 pixels adjusts the container width to 90%, makes images use the full available width and reduces the spacing between navigation links. The body contains Home, About, Courses and Contact sections, followed by the college footer. This practical demonstrates internal CSS, navigation links, page sections and responsive design.
+Aim: To design an ABC College website using internal CSS and responsive design techniques.
+
+Theory:
+
+CSS (Cascading Style Sheets) is used to control the appearance, layout and presentation of HTML webpages. It allows developers to apply colours, fonts, spacing, borders and alignment to different webpage elements.
+
+Internal CSS is written inside the style tag within the head section of an HTML document. It is useful when the styling is intended for a single webpage. CSS selectors are used to identify the HTML elements that need styling.
+
+The body selector is used to apply general styling to the webpage, such as font family, margin, padding and background colour. The header and footer selectors are used to style the top and bottom sections of the website. The nav selector controls the appearance of the navigation bar, while the nav a selector styles individual navigation links.
+
+The margin property controls the space outside an element, whereas padding controls the space between an element's content and its border. The width property specifies the width of an element. The text-align property controls horizontal text alignment, and the object-fit property controls how an image fits inside its container.
+
+The hover pseudo-class is used to change the appearance of navigation links when the user moves the pointer over them.
+
+A media query allows CSS rules to be applied according to the screen size. In this practical, a media query with a maximum width of 600 pixels adjusts the container width, image width and navigation link spacing for mobile devices.
