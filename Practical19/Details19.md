@@ -1,3 +1,19 @@
-The HTML document begins with the DOCTYPE declaration and contains the language attribute, UTF-8 character encoding, viewport meta tag and title Student Portal. Bootstrap CSS version 5.3.3 is connected through a CDN link so that Bootstrap classes can be used throughout the webpage. The body uses bg-light to apply a light background colour. A Bootstrap navigation bar is created using navbar, navbar-expand-md, navbar-dark and bg-primary classes. The navbar-expand-md class controls the responsive behaviour of the navigation bar at medium screen sizes. The container class keeps the navigation content properly aligned, while navbar-brand displays the portal name. The navigation links direct users to Home, Courses, Profile and Login sections.
+Title: Student Portal Using Bootstrap
 
-The welcome section uses a container with centre alignment and vertical padding to display a welcome message. The My Courses section uses Bootstrap's grid system. A row contains three columns, each displaying a course card for Computer Science, Mathematics and Web Development. The card, card-body, card-title and card-text classes organise the content, while h-100 makes the cards occupy the available height. The Student Profile section contains a form inside a centred column. It uses form-label, form-control and form-select classes to style the student name, email and course fields. Submit and Reset buttons use Bootstrap button classes with different colours. A separate Student Login section contains username and password fields, followed by a full-width Login button created using w-100. The footer uses a dark background, white text and centre alignment to display the copyright information. This practical demonstrates the use of Bootstrap navigation bars, responsive grids, cards, forms and buttons to create a student portal.
+Aim: To develop a student portal using Bootstrap components, grid layout, cards and form elements.
+
+Theory:
+
+Bootstrap is a front-end framework that provides predefined CSS classes and components for developing responsive websites. It simplifies webpage design by providing ready-made styling for navigation bars, buttons, cards, forms and other interface elements.
+
+The Bootstrap navbar component is used to create a navigation bar containing links to different sections of the student portal. The navbar-brand class is used for the main title or logo of the navigation bar. The navbar-dark and bg-primary classes control the colour scheme of the navigation bar.
+
+The Bootstrap grid system is used to organise webpage content into rows and columns. The container class provides a responsive content area, while row and column classes arrange content according to the available screen width.
+
+Cards are used to display information in separate sections. The card class creates the card container, card-body contains its main content, card-title displays its heading and card-text displays descriptive information. The h-100 class helps cards maintain equal height within a row.
+
+Bootstrap provides predefined form classes that improve the appearance of input fields. The form-label class styles form labels, form-control styles text inputs, and form-select styles dropdown menus. Spacing classes such as mb-3 and my-5 control the margins around form elements and sections.
+
+Button classes such as btn-primary, btn-success and btn-secondary provide different button styles.
+
+In this practical, these Bootstrap components are combined to create a student portal containing course cards, a student profile form, a login form and a navigation bar.
