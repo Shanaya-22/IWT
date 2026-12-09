@@ -1,3 +1,17 @@
-The HTML document begins with the DOCTYPE declaration and contains the title College Events. Internal CSS is used to style the webpage and demonstrate pseudo-classes and pseudo-elements. The body uses Arial font, a light background colour, no default margin and suitable padding. The main heading is centre-aligned and displayed in dark blue. The h1::after pseudo-element inserts an empty content area after the heading and displays it as a small orange horizontal line. The content property is used to generate this decorative element without adding another HTML tag. The navigation bar has a dark blue background, and its anchor links are displayed in white without underlines. The nav a:hover pseudo-class changes the link colour to yellow when the pointer moves over a navigation link.
+Title: College Events Using Pseudo-Classes and Pseudo-Elements
 
-The .card class styles each event card with a white background, fixed width, padding, rounded corners, centre alignment and a shadow. The position: relative property is applied to the card. The .card::before pseudo-element adds the text UPCOMING EVENT before the card's actual content, with an orange background and white bold text. The .card::after pseudo-element inserts Register Now! after the content and styles it like a blue label. The .card p:first-of-type selector targets the first paragraph inside each card and displays it in green and bold, making the event date stand out. The card:hover selector changes the background colour and slightly enlarges the card. The body contains two event cards, Annual College Fest and Technical Workshop, with their dates, descriptions, venues and View Details buttons. The footer displays the college copyright information. This practical demonstrates how pseudo-classes and pseudo-elements can add visual effects and decorative content through CSS.
+Aim: To design a college events webpage using CSS pseudo-classes and pseudo-elements.
+
+Theory:
+
+CSS pseudo-classes and pseudo-elements are special keywords used with selectors to style specific states or parts of HTML elements. They help create interactive and decorative effects without requiring additional HTML elements for every visual change.
+
+A pseudo-class selects an element based on its state, position or relationship with other elements. The hover pseudo-class applies styling when the user moves the pointer over an element. It is commonly used for navigation links, buttons and cards.
+
+The first-of-type pseudo-class selects the first element of a particular type among its sibling elements. For example, p:first-of-type selects the first paragraph element of its type within its parent.
+
+Pseudo-elements are used to style a specific part of an element or insert generated content. The before pseudo-element inserts content before an element's actual content, while the after pseudo-element inserts content after it. The content property specifies the text or generated content that should appear.
+
+In this practical, the after pseudo-element is used to create a decorative line below the main heading. The before pseudo-element adds an upcoming event label to event cards, while the after pseudo-element displays a registration message.
+
+The hover effect is also applied to event cards and buttons to change their appearance when the user interacts with them. These techniques improve the visual presentation and interactivity of the college events webpage.
