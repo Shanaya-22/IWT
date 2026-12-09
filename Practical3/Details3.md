@@ -1,3 +1,17 @@
-The HTML document begins with the DOCTYPE declaration, which specifies that HTML5 is being used. The HTML tag contains the language attribute set to English, and the head section includes the UTF-8 character encoding and the page title Department Website. The body is organised using semantic HTML elements, which give meaning to different parts of the webpage. The header tag contains the main heading CSE Department, identifying the webpage as the official section for the Computer Science and Engineering department. Below it, the nav tag creates a navigation area containing two links: About and News. These links use IDs to direct users to the corresponding sections of the same webpage.
+Title: CSE Department Website Using Semantic HTML
 
-The section tag is used to create the About Us area, which contains a heading and a paragraph explaining that the department teaches computer science and engineering. The article tag is used to display independent content under Latest News, announcing a coding contest on Friday. The aside tag provides additional or supporting information in a separate area, where Quick Links such as Syllabus and Timetable are mentioned. Finally, the footer tag displays the year and department information. These semantic elements make the webpage more organised and easier for browsers, search engines and assistive technologies to understand. This practical demonstrates how a department website can be divided into meaningful sections using HTML5 structural tags.
+Aim: To design a basic Computer Science and Engineering department webpage using semantic HTML elements.
+
+Theory:
+
+Semantic HTML refers to the use of HTML elements that clearly describe the meaning and purpose of the content they contain. Instead of using generic elements everywhere, semantic tags provide meaningful structure to different sections of a webpage.
+
+Semantic elements make websites easier to understand, maintain and navigate. They also help search engines understand webpage content and improve accessibility for users who use assistive technologies.
+
+The header tag represents the introductory section of a webpage, usually containing the website name or main heading. The nav tag is used to create a navigation section containing links to different parts of the webpage.
+
+The section tag groups related information under a common topic. The article tag represents independent or self-contained content, such as a news article or announcement. The aside tag contains additional information related to the main content, such as quick links, notices or supplementary details.
+
+The footer tag represents the bottom section of a webpage. It commonly contains copyright information and other relevant details.
+
+In this practical, semantic elements are used to organise the CSE department website into sections such as About Us, Latest News and Quick Links.
