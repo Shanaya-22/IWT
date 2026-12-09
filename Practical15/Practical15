@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /* General Styling */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f1f3f6;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #172554;
+            color: white;
+            padding: 2vh 4vw;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 10px;
+        }
+
+        header p {
+            font-size: 1rem;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #dc2626;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+        }
+
+        nav a:hover {
+            background-color: #991b1b;
+        }
+
+        /* Breaking News */
+        .breaking {
+            background-color: #fff0f0;
+            padding: 15px;
+            margin: 20px 3vw;
+            border-left: 5px solid red;
+        }
+
+        .breaking h3 {
+            color: red;
+            display: inline;
+        }
+
+        /* Main Content */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px 3vw;
+        }
+
+        /* News Section */
+        .news {
+            flex: 3;
+            min-width: 60%;
+        }
+
+        .news h2 {
+            color: #172554;
+            border-bottom: 2px solid red;
+            padding-bottom: 10px;
+        }
+
+        /* News Cards */
+        .card {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            display: flex;
+            gap: 20px;
+            box-shadow: 0 2px 6px #00000015;
+        }
+
+        .card img {
+            width: 35%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .details {
+            flex: 1;
+        }
+
+        .details h3 {
+            color: #1e3a8a;
+            margin-top: 5px;
+        }
+
+        .details p {
+            line-height: 1.5;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            flex: 1;
+            min-width: 220px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            height: fit-content;
+        }
+
+        .sidebar h2 {
+            color: #dc2626;
+        }
+
+        .sidebar li {
+            margin-bottom: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        /* Tablet View */
+        @media (max-width: 768px) {
+
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+
+            .news {
+                min-width: 100%;
+            }
+
+            .sidebar {
+                width: 100%;
+            }
+        }
+
+        /* Mobile View */
+        @media (max-width: 480px) {
+
+            header h1 {
+                font-size: 1.6rem;
+            }
+
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .card {
+                flex-direction: column;
+            }
+
+            .card img {
+                width: 100%;
+                height: 180px;
+            }
+
+            .container {
+                padding: 12px;
+            }
+
+            .breaking {
+                margin: 12px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>THE DAILY TIMES</h1>
+        <p>Your Daily Source of News and Information</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Politics</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+        <a href="#">Business</a>
+        <a href="#">Entertainment</a>
+    </nav>
+
+    <!-- Breaking News -->
+    <div class="breaking">
+        <h3>BREAKING NEWS:</h3>
+        <span>Latest updates from around the world!</span>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- News Articles -->
+        <main class="news">
+
+            <h2>Latest News</h2>
+
+            <!-- News 1 -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=600"
+                     alt="Newspaper and news reporting">
+
+                <div class="details">
+                    <h3>Latest National Updates</h3>
+
+                    <p>
+                        Stay informed about the latest
+                        developments, government decisions
+                        and important events across the country.
+                    </p>
+
+                    <p><b>Category:</b> National News</p>
+                </div>
+
+            </div>
+
+            <!-- News 2 -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?w=600"
+                     alt="Football players playing a match">
+
+                <div class="details">
+                    <h3>Sports News and Updates</h3>
+
+                    <p>
+                        Get the latest sports updates,
+                        match results, tournament news
+                        and player performances.
+                    </p>
+
+                    <p><b>Category:</b> Sports</p>
+                </div>
+
+            </div>
+
+            <!-- News 3 -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600"
+                     alt="Modern computer technology circuit board">
+
+                <div class="details">
+                    <h3>Technology and Innovation</h3>
+
+                    <p>
+                        Explore the latest innovations,
+                        artificial intelligence developments
+                        and new technology trends.
+                    </p>
+
+                    <p><b>Category:</b> Technology</p>
+                </div>
+
+            </div>
+
+        </main>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>Trending Topics</h2>
+
+            <ul>
+                <li>Artificial Intelligence</li>
+                <li>Cricket World Updates</li>
+                <li>Stock Market News</li>
+                <li>Global Economy</li>
+                <li>Science and Space</li>
+            </ul>
+
+        </aside>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 The Daily Times</p>
+        <p>All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
