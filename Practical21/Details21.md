@@ -1,3 +1,21 @@
-The HTML document begins with the DOCTYPE declaration and contains the language attribute, character encoding, viewport meta tag and title ABC College Events. The viewport meta tag helps the webpage adjust according to the screen width of the device. Internal CSS uses the universal selector to apply box-sizing: border-box to all elements, ensuring that padding and borders are included within their specified dimensions. The body uses Arial font, removes the default margin and applies a light background colour. The header has a dark blue background, white text, centre alignment and padding. The navigation bar uses a blue background, with white bold links and a hover effect that changes their colour to yellow. The introduction section uses centre alignment and padding to display the heading Upcoming College Events and a short description.
+Practical 21
 
-The event gallery uses Flexbox to arrange the event cards. The display: flex property creates a flexible layout, justify-content: center centres the cards, flex-wrap: wrap allows them to move onto additional lines, and gap provides spacing between them. Each event card has a white background, a fixed width of 300 pixels, padding and rounded corners. The images occupy the full width of the cards and use object-fit: cover to maintain a neat appearance. The webpage contains three event cards: Annual College Fest, Technical Workshop and Freshers Party. The images use the srcset attribute to provide different image sizes, allowing the browser to select a suitable version. The sizes attribute tells the browser how much space the image is expected to occupy at different screen widths. The loading="lazy" attribute delays image loading until it is needed, while decoding="async" allows the browser to decode the image without blocking other page work. Media queries adjust the event card widths and heading sizes for tablet and mobile screens. The footer contains the college name, email address and copyright information.
+Title: Responsive College Events Website
+
+Aim: To create a responsive college events website using CSS Flexbox, responsive images and media queries.
+
+Theory:
+
+Responsive web design is an approach used to develop websites that automatically adjust their layout and content according to the screen size and device being used. It ensures that webpages remain readable and usable on desktops, tablets and mobile phones.
+
+CSS Flexbox is used to arrange event cards inside a flexible container. The display: flex property creates a flex container, while justify-content controls the horizontal distribution of items. The flex-wrap property allows cards to move onto another line when there is insufficient space. The gap property creates spacing between the cards.
+
+HTML provides different attributes that help images adapt to different devices. The srcset attribute allows the browser to select from multiple image sources according to the display requirements. The sizes attribute tells the browser how much space an image is expected to occupy at different screen widths.
+
+The loading attribute can be set to lazy so that images are loaded only when they are needed as the user moves through the webpage. This can reduce unnecessary initial loading and improve page performance.
+
+The decoding attribute can be set to async, allowing the browser to decode an image asynchronously rather than delaying other page rendering work.
+
+Media queries are used to change the layout according to screen dimensions. They can adjust the number of cards in a row, image sizes, spacing and other layout properties for tablets and mobile devices.
+
+These techniques help create a responsive college events website that displays event information and images effectively across different devices.
