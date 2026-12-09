@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Events</title>
+
+    <style>
+
+        /* Body Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        /* Main Heading */
+        h1 {
+            text-align: center;
+            color: #172554;
+        }
+
+        h1::after {
+            content: "";
+            display: block;
+            width: 100px;
+            height: 4px;
+            background-color: #f97316;
+            margin: 10px auto;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #172554;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        /* Pseudo-class */
+        nav a:hover {
+            color: #facc15;
+        }
+
+        /* Event Card */
+        .card {
+            background-color: white;
+            width: 350px;
+            padding: 25px;
+            margin: 30px auto;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #00000020;
+            position: relative;
+        }
+
+        /* Pseudo-element Before */
+        .card::before {
+            content: "UPCOMING EVENT";
+            background-color: #f97316;
+            color: white;
+            padding: 6px 10px;
+            font-size: 12px;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        /* Event Heading */
+        .card h2 {
+            color: #1e3a8a;
+        }
+
+        /* Pseudo-class */
+        .card p:first-of-type {
+            color: #15803d;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element After */
+        .card::after {
+            content: "Register Now!";
+            display: block;
+            background-color: #2563eb;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        /* Hover Effect */
+        .card:hover {
+            background-color: #fff7ed;
+            transform: scale(1.03);
+        }
+
+        /* Button */
+        button {
+            background-color: #172554;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #f97316;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            background-color: #172554;
+            color: white;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>ABC College Events</h1>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Events</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Event Card -->
+    <div class="card">
+
+        <h2>Annual College Fest</h2>
+
+        <p>Date: 20 December 2026</p>
+
+        <p>
+            Join us for an exciting college festival
+            featuring music, dance, competitions
+            and fun activities.
+        </p>
+
+        <p>Venue: College Auditorium</p>
+
+        <button>View Details</button>
+
+    </div>
+
+    <!-- Second Event -->
+    <div class="card">
+
+        <h2>Technical Workshop</h2>
+
+        <p>Date: 25 December 2026</p>
+
+        <p>
+            Participate in an interesting workshop
+            on web development, programming
+            and emerging technologies.
+        </p>
+
+        <p>Venue: Computer Lab</p>
+
+        <button>View Details</button>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ABC College. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
