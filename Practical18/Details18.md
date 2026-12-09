@@ -1,3 +1,17 @@
-The HTML document begins with the DOCTYPE declaration and includes the language, character encoding and viewport information. The viewport meta tag ensures that the webpage adjusts to different screen sizes. The title is set as ABC College Website. Bootstrap CSS version 5.3.3 is connected through the CDN link in the head section, allowing the webpage to use Bootstrap's predefined classes for layout, colours, spacing and buttons. The body uses the bg-light class to apply a light background. The header uses classes such as bg-primary, text-white, text-center and p-4 to create a blue background, white text, centre alignment and padding. The navigation bar uses navbar, navbar-dark and bg-dark classes to create a dark navigation area. The navbar-brand class styles the college name, while nav-link gives a consistent appearance to the navigation links.
+Title: ABC College Website Using Bootstrap
 
-The welcome section uses the container class to provide horizontal spacing, text-center to align the content and py-5 to add vertical padding. The About section uses Bootstrap's grid system, where a row contains two columns. The col-md-6 class makes each column occupy half the available width on medium and larger screens. The img-fluid class ensures that the college image adjusts to its container width, while rounded gives it curved corners. The Courses section uses another row with three columns to display B.Tech, BBA and MBA. Each course is placed inside a styled card-like div using classes such as bg-white, p-4, rounded and text-center. Bootstrap button classes create the Explore More and View Details buttons. Finally, the footer uses bg-dark, text-white, text-center and p-4 to create a dark footer containing the college name, email address and copyright information. This practical demonstrates how Bootstrap simplifies webpage design by providing ready-made responsive layout and styling classes.
+Aim: To create a responsive ABC College website using the Bootstrap framework.
+
+Theory:
+
+Bootstrap is a popular front-end CSS framework used to create responsive and mobile-friendly websites. It provides predefined CSS classes and ready-made components that reduce the amount of custom CSS required. It helps developers create consistent designs and saves time during webpage development.
+
+Bootstrap can be included in an HTML document using a Content Delivery Network (CDN) stylesheet. A CDN allows the webpage to load the Bootstrap stylesheet from an external server.
+
+Bootstrap provides a responsive grid system based on containers, rows and columns. The container class creates a responsive content area. The row class groups columns horizontally, while column classes divide the available space into different sections.
+
+Bootstrap also provides predefined classes for colours, spacing, alignment, backgrounds and text formatting. Classes such as bg-primary and bg-dark apply background colours, while text-white and text-primary control text colours. Spacing classes such as p-4 and py-5 control padding.
+
+The navbar component is used to create navigation bars. The btn and btn-primary classes create styled buttons. The img-fluid class makes images responsive so that they adjust according to the available width.
+
+In this practical, Bootstrap is used to create the header, navigation bar, welcome section, about section, course cards and footer of ABC College. The grid system arranges content into columns, while predefined utility classes control the appearance and spacing of different sections.
