@@ -1,3 +1,17 @@
-The HTML document starts with the DOCTYPE declaration and contains the HTML tag with the language attribute set to English. The head section includes the UTF-8 character encoding and the title Student Registration Form. The body begins with the h1 heading Student Registration, followed by a form created using the form tag. A form is used to collect information from users and contains different input elements depending on the type of information required. The first field uses input type="text" to collect the student's name. The next field uses input type="password", which hides the characters entered by the user so that the password is not displayed as ordinary text.
+Title: Student Registration Form Using HTML
 
-The form also contains radio buttons for selecting gender. Both radio buttons have the same name attribute, allowing the user to select only one option from Female and Male. Checkboxes are used for selecting hobbies such as Music, Sports and Coding. Unlike radio buttons, checkboxes allow users to select more than one option. A dropdown menu is created using the select tag, with option tags displaying BTech CSE, BTech ECE and BCA as available courses. The textarea tag provides a larger space for entering the student's address, while the rows and cols attributes control its visible dimensions. Finally, the Submit button is used to submit the form, and the Reset button clears the entered values. This practical demonstrates different HTML form controls used to collect student information.
+Aim: To create a student registration form using different HTML form elements.
+
+Theory:
+
+HTML forms are used to collect information from users and allow them to submit it for processing. Forms are commonly used for student registrations, login pages, online applications, feedback collection and surveys.
+
+The form tag defines the form area in which different input elements are placed. The input tag is used to collect information from users. It supports different input types according to the kind of information required.
+
+The text input type allows users to enter normal text, such as their name. The password input type hides the entered characters for privacy. Radio buttons allow users to select only one option from a group, such as gender. Checkboxes allow users to select multiple options, such as hobbies.
+
+The select tag creates a dropdown menu, and the option tag defines the choices available in that menu. The textarea tag provides a larger input area for information such as an address or comments.
+
+The submit button is used to submit the entered information, while the reset button clears the entered values and restores the form to its initial state.
+
+In this practical, these elements are combined to create a student registration form that collects personal information, gender, hobbies, course selection and address.
