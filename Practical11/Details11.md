@@ -1,3 +1,17 @@
-The HTML document starts with the DOCTYPE declaration and contains the title ABC College Website inside the head section. This practical demonstrates three ways of applying CSS: inline CSS, internal CSS and external CSS. Internal CSS is written inside the style tag. The h2 selector changes all second-level headings to dark blue and sets their font size to 26 pixels. The p selector changes the font family, font size and colour of paragraphs. The class selector .highlight applies green colour and bold formatting to any element assigned that class. External CSS is connected using the link tag, which refers to a separate file named style.css. Inline CSS is also used directly inside HTML elements, such as the main heading and footer text, to set their colour and alignment.
+Title: ABC College Website Using CSS
 
-The body is divided into a header, navigation bar, main content and footer. The header displays ABC COLLEGE and the tagline Knowledge | Excellence | Success. The inline style attribute makes the heading and tagline white and centre-aligned. The navigation bar contains links to Home, About, Courses and Contact, each pointing to its respective section. The main area contains four sections. The Home section welcomes visitors and highlights the admission announcement using the highlight class. The About section describes the college's learning environment and facilities. The Courses section displays the available B.Tech, BBA, MBA and BCA programmes in an unordered list. The Contact section provides the college email address and phone number. Finally, the footer displays the college copyright information. This practical demonstrates how different methods of applying CSS can be used together to design a college website.
+Aim: To design an ABC College website using different methods of applying CSS, including inline, internal and external CSS.
+
+Theory:
+
+CSS (Cascading Style Sheets) is a stylesheet language used to control the appearance and layout of HTML webpages. HTML provides the structure of a webpage, whereas CSS is responsible for its visual presentation. It allows developers to modify colours, fonts, spacing, borders, backgrounds and alignment.
+
+There are three main methods of applying CSS: inline CSS, internal CSS and external CSS.
+
+Inline CSS is written directly inside an HTML element using the style attribute. It applies styling to that particular element. Internal CSS is written inside the style tag within the head section of an HTML document. It is useful when styling a single webpage. External CSS is written in a separate file with a .css extension and connected to the HTML document using the link tag. It is useful when the same styling needs to be applied across multiple webpages.
+
+CSS selectors identify the HTML elements that need to be styled. An element selector targets elements using their tag names. A class selector begins with a dot and targets elements having a particular class. An ID selector targets an element with a specific ID.
+
+CSS properties such as color, background-color, font-size, font-family, text-align and padding control the appearance of webpage elements. The hover pseudo-class applies a different style when the user moves the pointer over an element.
+
+In this practical, all three CSS methods are demonstrated while designing the Home, About, Courses and Contact sections of ABC College.
