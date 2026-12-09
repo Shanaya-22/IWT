@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Greenfield University</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <style>
+
+        /* General Styling */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f2;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #12372a;
+            color: white;
+            padding: 15px 5%;
+        }
+
+        header h2 {
+            margin: 0;
+            font-weight: bold;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #12372a;
+            padding: 10px 5% 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 25px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #f4ce78;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #e8eee5;
+            padding: 60px 5%;
+        }
+
+        .hero h1 {
+            color: #12372a;
+            font-size: 42px;
+            font-weight: bold;
+        }
+
+        .hero p {
+            color: #555;
+            line-height: 1.8;
+            margin-top: 20px;
+        }
+
+        .hero img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+        }
+
+        /* Button */
+        .btn-custom {
+            background-color: #12372a;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            margin-top: 15px;
+        }
+
+        .btn-custom:hover {
+            background-color: #285c43;
+            color: white;
+        }
+
+        /* Information Strip */
+        .stats {
+            background-color: #d6a84f;
+            padding: 25px 10px;
+            text-align: center;
+        }
+
+        .stats h3 {
+            color: #12372a;
+            font-size: 28px;
+        }
+
+        .stats p {
+            margin: 0;
+            color: #333;
+        }
+
+        /* About Section */
+        .about {
+            padding: 60px 5%;
+        }
+
+        .about h2 {
+            color: #12372a;
+            margin-bottom: 20px;
+        }
+
+        .about img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+
+        /* Academic Programmes */
+        .programmes {
+            background-color: #12372a;
+            color: white;
+            padding: 50px 5%;
+        }
+
+        .programmes h2 {
+            color: #f4ce78;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .programme-item {
+            padding: 20px;
+            border-bottom: 1px solid #829b8b;
+        }
+
+        .programme-item h4 {
+            color: #f4ce78;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 45px 5%;
+            background-color: #e8eee5;
+        }
+
+        .contact h2 {
+            color: #12372a;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0b2119;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Tablet */
+        @media (max-width: 768px) {
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero img {
+                margin-top: 25px;
+                height: 250px;
+            }
+
+            .about img {
+                margin-top: 20px;
+            }
+
+        }
+
+        /* Mobile */
+        @media (max-width: 480px) {
+
+            header h2 {
+                font-size: 22px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .hero {
+                padding: 35px 5%;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>GREENFIELD UNIVERSITY</h2>
+        <p class="mb-0">Inspiring Minds, Creating Futures</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">Our University</a>
+        <a href="#programmes">Programmes</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="container-fluid">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-6">
+
+                    <h1>Discover Your Potential</h1>
+
+                    <p>
+                        Education is the foundation of a successful
+                        future. Join Greenfield University and explore
+                        opportunities to learn, grow and innovate.
+                    </p>
+
+                    <button class="btn btn-custom">
+                        Explore University
+                    </button>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1562774053-701939374585?w=1000"
+                        alt="Greenfield University campus"
+                        width="1000"
+                        height="650">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- University Statistics -->
+    <section class="stats">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-6 col-md-3">
+                    <h3>5000+</h3>
+                    <p>Students</p>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h3>200+</h3>
+                    <p>Faculty Members</p>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h3>30+</h3>
+                    <p>Programmes</p>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h3>50+</h3>
+                    <p>Years of Excellence</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <div class="container-fluid">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-6">
+
+                    <h2>Learning Beyond Classrooms</h2>
+
+                    <p>
+                        Greenfield University provides an environment
+                        that encourages creativity, research and
+                        practical learning.
+                    </p>
+
+                    <p>
+                        Our focus is on academic excellence,
+                        personality development and preparing
+                        students for future challenges.
+                    </p>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?w=900"
+                        alt="University library and study area"
+                        width="900"
+                        height="600">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Academic Programmes -->
+    <section class="programmes" id="programmes">
+
+        <div class="container">
+
+            <h2>Explore Our Academic Programmes</h2>
+
+            <div class="row">
+
+                <div class="col-md-4">
+                    <div class="programme-item">
+                        <h4>Engineering</h4>
+                        <p>
+                            Technology, innovation and
+                            computer science.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="programme-item">
+                        <h4>Management</h4>
+                        <p>
+                            Business administration and
+                            leadership studies.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="programme-item">
+                        <h4>Sciences</h4>
+                        <p>
+                            Scientific research and
+                            academic development.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <div class="container text-center">
+
+            <h2>Get in Touch</h2>
+
+            <p>Have questions about admissions or courses?</p>
+
+            <p>Email: info@greenfield.edu</p>
+
+            <p>Phone: 9876543210</p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <h4>GREENFIELD UNIVERSITY</h4>
+
+        <p>Knowledge is the key to success.</p>
+
+        <p class="mb-0">
+            © 2026 Greenfield University. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
