@@ -1,3 +1,17 @@
-The HTML document begins with the DOCTYPE declaration and contains the title Animated College Gallery. Internal CSS styles the webpage and demonstrates CSS animations, transitions and transformations. The body uses Arial font, a light background colour, no default margin and suitable padding. The main heading is centre-aligned and displayed in dark purple. An animation called headingMove is applied to the heading using the animation property. The @keyframes rule defines how the animation changes over time. At the beginning, the heading is moved upwards by 50 pixels and has zero opacity, making it invisible. At the end, it returns to its normal position and its opacity becomes one, making it fully visible. This creates a smooth entrance effect when the webpage loads.
+Title: Animated College Gallery
 
-The .gallery class uses display: flex to arrange the image cards in a row. The justify-content property centres the cards, flex-wrap allows them to move onto additional lines when needed, and gap provides spacing between them. Each .card has a white background, fixed width, padding, rounded corners, centre alignment and a shadow. The card:hover selector uses transform to move the card upwards and slightly increase its size. The transition property makes changes in the transform and shadow appear smoothly. Images are given a fixed height and rounded corners, while their hover effect enlarges them slightly. The button uses a transition to smoothly change its background colour and size. It also uses the buttonPulse animation, which repeatedly changes its scale between normal size and a slightly larger size. The body contains three gallery cards: College Life, Technology and College Events, each with an image, description and Explore More button. The footer displays the college copyright information.
+Aim: To create an animated college image gallery using CSS animations, transitions and transforms.
+
+Theory:
+
+CSS animations and transitions are used to add movement and visual effects to webpage elements. They make webpages more attractive and interactive by allowing elements to change their appearance smoothly.
+
+The @keyframes rule is used to define the different stages of an animation. It specifies how an element should appear at different points during the animation. The from and to keywords represent the starting and ending states, while percentage values can be used to define intermediate stages.
+
+The animation property applies an animation to an element. It controls characteristics such as animation name, duration, timing function and repetition. For example, an animation can make a heading move from the top of the page to its normal position while gradually becoming visible.
+
+CSS transitions allow changes in property values to happen smoothly over a specified duration. They are commonly used for hover effects on buttons, images and cards.
+
+The transform property is used to rotate, scale, translate or skew an element. The scale function changes the size of an element, while translateY moves it vertically. These effects can be combined to create attractive card and image hover effects.
+
+In this practical, the headingMove animation is used to animate the main heading, while the buttonPulse animation creates a repeated pulsing effect on buttons. Transitions and transforms are applied to gallery cards and images to create smooth movement when the user interacts with them.
