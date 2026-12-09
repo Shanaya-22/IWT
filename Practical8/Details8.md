@@ -1,3 +1,17 @@
-The HTML document begins with the DOCTYPE declaration and uses the HTML tag with the language attribute set to English. The head section contains several meta tags that provide information about the webpage. The charset attribute is set to UTF-8 so that the browser can correctly interpret and display different characters. The description meta tag provides a short explanation of the webpage, while the keywords meta tag contains relevant terms such as HTML, CSS, web course and college. The author meta tag identifies Gursheen as the author of the webpage. The viewport meta tag uses width=device-width and initial-scale=1.0 to ensure that the webpage adjusts properly to the width of different devices. The title tag sets the browser tab title as Web Technologies Course | Chitkara, and the link tag connects a favicon that appears beside the page title in the browser tab.
+Title: Web Technologies Course Webpage Using HTML Metadata
 
-The body uses semantic HTML elements to organise the course information. The header tag contains the main heading Web Technologies Course, which introduces the purpose of the webpage. The main tag represents the central content of the page and contains two separate section elements. The first section is titled Course Overview and includes a paragraph explaining that the course teaches HTML, CSS and Bootstrap. The second section is titled What You Will Learn and explains that students will learn to build and deploy websites. The footer tag is placed at the bottom of the webpage and displays the copyright symbol using the HTML entity ©, followed by the year and the name of Chitkara University. This practical demonstrates the use of metadata, favicons, semantic elements and structured content while creating an informative course webpage.
+Aim: To create a Web Technologies course webpage using HTML metadata and semantic elements.
+
+Theory:
+
+HTML metadata refers to information about a webpage that is written inside the head section of an HTML document. Metadata is generally not displayed directly on the webpage, but it provides important information to browsers, search engines and other web services.
+
+The meta charset attribute specifies the character encoding used by the webpage. UTF-8 is commonly used because it supports a wide range of characters and symbols.
+
+The meta description attribute provides a short summary of the webpage. Search engines may use this description when displaying search results. The keywords attribute specifies words related to the webpage, while the author attribute identifies the creator of the document.
+
+The viewport meta tag is important for responsive web design. It controls how the webpage is displayed on different screen sizes, especially mobile devices. The title tag defines the webpage title displayed in the browser tab.
+
+The link tag can be used to connect external resources to an HTML document. In this practical, it is used to add a favicon, which is the small icon displayed beside the webpage title in the browser tab.
+
+Semantic elements such as header, main, section and footer are used to organise the webpage content into meaningful areas. These elements improve the structure and readability of the document.
