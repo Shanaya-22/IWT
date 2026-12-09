@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf0f8;
+            color: #333;
+            margin: 0;
+            padding: 30px;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            width: 450px;
+            margin: auto;
+            padding: 25px;
+            border: 2px solid #ccc;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        /* ID Selector */
+        #heading {
+            color: darkblue;
+            font-size: 28px;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            padding: 10px;
+            border: 1px solid blue;
+            border-radius: 5px;
+        }
+
+        /* Combined Selector */
+        .profile p {
+            font-size: 16px;
+            color: #555;
+        }
+
+        /* Specificity */
+        p.skill {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Button Styling */
+        button {
+            background-color: #2563eb;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="profile">
+
+        <h1 id="heading">Student Profile</h1>
+
+        <img src="liana-s-sNh7aOgC2eg-unsplash.jpg"
+             alt="Student Profile Photo"
+             width="120"
+             height="120">
+
+        <h2>Personal Details</h2>
+
+        <p>Name: Shanaya Walia</p>
+        <p>Roll Number: 101</p>
+        <p>Course: B.Tech Computer Science</p>
+        <p>College: ABC College</p>
+
+        <h2>My Skills</h2>
+
+        <p class="skill">
+            HTML, CSS, C Programming
+        </p>
+
+        <h2>Contact Details</h2>
+
+        <input type="text" placeholder="Enter your email">
+
+        <br><br>
+
+        <button>Submit</button>
+
+    </div>
+
+</body>
+</html>
