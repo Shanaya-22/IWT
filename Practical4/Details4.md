@@ -1,3 +1,15 @@
-The HTML document starts with the DOCTYPE declaration and contains the HTML structure with the language set to English. The head section includes UTF-8 character encoding and the title Course Information. The body begins with the main heading BTech CSE Course, which has an ID named top. This ID is used to identify the beginning of the webpage so that users can navigate back to it. Two anchor links are provided below the heading: Subjects and Timetable. These links use the hash symbol followed by the IDs of the respective sections, allowing users to jump directly to those parts of the same webpage without opening another page.
+Title: Course Information Webpage
 
-The Subjects section uses an ordered list created with the ol tag, displaying Programming in C, Mathematics and IWT in numbered form. The Topics in IWT section uses an unordered list created with the ul tag, where HTML and CSS are displayed as topics. HTML contains another nested unordered list showing its subtopics, Tags and Forms. The Timetable section uses the table tag to arrange information into rows and columns. The tr tag creates table rows, the th tag creates heading cells, and the td tag creates ordinary data cells. The border attribute adds a border, while cellpadding provides spacing inside the cells. At the end, the Back to top link takes the user to the beginning of the page, and the College Website link opens the Chitkara University website in a new tab. This practical demonstrates lists, nested lists, tables and internal and external hyperlinks.
+Aim: To create a course information webpage using HTML lists, tables and hyperlinks.
+
+Theory:
+
+HTML provides different elements to organise information on a webpage. Lists are used to display related items in an organised manner, while tables are used to represent information in rows and columns. Hyperlinks allow users to navigate between different sections of a webpage or visit external websites.
+
+There are two main types of lists in HTML: ordered lists and unordered lists. The ol tag creates an ordered list in which items are displayed using numbers or letters. The ul tag creates an unordered list in which items are displayed using bullet points. The li tag represents an individual item in a list. A nested list is created by placing one list inside another list item.
+
+HTML tables are used to display structured information. The table tag creates the table, the tr tag defines a row, the th tag defines a heading cell, and the td tag defines a normal data cell. The border attribute adds borders to the table, while the cellpadding attribute controls the space between cell content and its border.
+
+The a tag creates hyperlinks. Internal links allow users to move to different sections of the same webpage by using the id attribute. External links connect users to other websites. The back-to-top link allows users to return to the beginning of the webpage.
+
+In this practical, lists are used to display subjects and topics, a table is used to display the course timetable, and hyperlinks are used for navigation.
