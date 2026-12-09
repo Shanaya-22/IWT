@@ -1,3 +1,17 @@
-The HTML document starts with the DOCTYPE declaration and contains the head section with the title College Student Portal. The body begins with the main heading ABC College Student Portal, followed by a horizontal line created using the hr tag. A welcome heading and paragraph introduce the student portal. The navigation menu is created using anchor tags that link to different sections of the same webpage. These links include Home, Courses, Attendance, Notices and Feedback. Each link uses the hash symbol followed by the ID of the corresponding section, allowing users to move directly to the required area. HTML comments are also included in the code to identify different sections, making the source code easier to read and understand.
+Title: College Student Portal Using HTML
 
-The Home section displays basic student information such as name, roll number and course using paragraph tags. The My Courses section uses an unordered list to display Computer Science, Mathematics, Programming and Database Management. The Attendance section contains a table with Subject and Attendance as its column headings, followed by the attendance percentages for Mathematics and Programming. The College Notices section uses another unordered list to display important announcements about examinations, fest registration and assignment deadlines. The Feedback Form contains text and email input fields, along with a textarea where students can enter their feedback. The Submit and Reset buttons allow users to submit or clear the form. The webpage ends with a horizontal line, a thank-you message and the name of the college portal. This practical demonstrates how different HTML elements can be combined to create a simple student portal.
+Aim: To create a basic college student portal using HTML elements such as navigation links, tables, lists and forms.
+
+Theory:
+
+A student portal is a website that provides students with access to important academic and institutional information. It can contain student details, course information, attendance records, college notices and feedback forms.
+
+HTML headings and paragraphs are used to display information in a structured manner. The h1 tag is generally used for the main heading, while h2 and h3 are used for subheadings. The p tag displays normal text.
+
+The a tag is used to create navigation links that allow users to move between different sections of the portal. The id attribute assigns a unique identifier to a particular element. By using the id value in a hyperlink, users can directly navigate to the required section of the same webpage.
+
+The ul and li tags are used to display course names and college notices in list form. The table, tr, th and td tags are used to organise attendance information into rows and columns.
+
+The form tag is used to collect feedback from students. Input fields allow users to enter their name and email address, while the textarea element provides space for writing longer comments. Submit and reset buttons allow users to submit or clear the entered information.
+
+This practical demonstrates how different HTML elements can be combined to create a simple student information portal.
