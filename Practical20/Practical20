@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABC College Website</title>
+
+    <style>
+
+        /* Body Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f5fa;
+        }
+
+        /* Header */
+        header {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #2563eb;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* Main Content */
+        .container {
+            width: 85%;
+            margin: 30px auto;
+            background-color: white;
+            padding: 25px;
+        }
+
+        h2 {
+            color: #172554;
+            text-align: center;
+        }
+
+        p {
+            color: #444;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        /* Image */
+        img {
+            display: block;
+            width: 60%;
+            height: 250px;
+            object-fit: cover;
+            margin: 20px auto;
+        }
+
+        /* Button */
+        button {
+            display: block;
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            margin: 20px auto;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+
+            .container {
+                width: 90%;
+            }
+
+            img {
+                width: 100%;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ABC COLLEGE</h1>
+        <p style="color:white;">Learn Today, Lead Tomorrow</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="container" id="home">
+
+        <h2>Welcome to ABC College</h2>
+
+        <p>
+            Welcome to ABC College. We provide quality
+            education and excellent learning opportunities
+            for students.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=800"
+             alt="College campus">
+
+    </section>
+
+    <!-- About Section -->
+    <section class="container" id="about">
+
+        <h2>About Our College</h2>
+
+        <p>
+            Our college focuses on academic excellence,
+            practical learning and student development.
+        </p>
+
+    </section>
+
+    <!-- Courses Section -->
+    <section class="container" id="courses">
+
+        <h2>Our Courses</h2>
+
+        <p>B.Tech - Engineering and Technology</p>
+        <p>BBA - Business Administration</p>
+        <p>MBA - Management Studies</p>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="container" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: abccollege@gmail.com</p>
+        <p>Phone: 9876543210</p>
+
+        <button>Contact College</button>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p style="color:white;">
+            © 2026 ABC College. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
