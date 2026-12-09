@@ -1,13 +1,13 @@
-Title: Study of Client-Server Architecture Using HTML
+Title: Client-Server Architecture
 
-Aim:
-
-To understand the basic concept of client-server architecture and create a simple HTML webpage demonstrating how a client sends a request and a server provides a response.
+Aim: To understand the basic concept of client-server architecture and create a simple HTML webpage demonstrating communication between a client and a server.
 
 Theory:
 
-Client-server architecture is a model in which two systems communicate with each other over a network. The client is generally a web browser that sends a request to access a webpage or resource. The server receives the request, processes it and sends an appropriate response to the client.
+Client-server architecture is a network model in which two main components, a client and a server, communicate with each other to exchange information. A client is a device or application that requests information or services, whereas a server is a computer or system that receives requests, processes them and sends back responses.
 
-HTML (HyperText Markup Language) is used to structure the webpage. The <h1> tag defines the main heading, the <p> tag displays a paragraph, and the <img> tag is used to insert an image. The src attribute specifies the image location, while the alt attribute provides alternative text if the image cannot be displayed.
+A web browser such as Google Chrome acts as a client. When a user enters a website address, the browser sends a request to the web server. The server processes the request and returns the required webpage or information. The browser then displays the response to the user. This communication generally takes place using HTTP or HTTPS protocols.
 
-This practical demonstrates the basic structure of an HTML document and introduces the communication between a client and a server.
+HTML (HyperText Markup Language) is used to create the structure of webpages. The h1 tag is used to display the main heading, while the p tag is used to display paragraphs. The img tag is used to insert images into a webpage. Its src attribute specifies the image location, and the alt attribute provides alternative text if the image cannot be displayed.
+
+This practical demonstrates the basic structure of a webpage and introduces the relationship between a web browser and a web server.
