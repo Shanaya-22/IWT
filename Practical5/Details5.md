@@ -1,3 +1,15 @@
-The HTML document begins with the DOCTYPE declaration and uses the HTML tag with the language attribute set to English. The head section contains the character encoding and the title College Event Webpage. The body section contains the visible content of the webpage, beginning with the h1 heading Annual Fest 2026. This heading identifies the event and acts as the main title. An image is added using the img tag, with its source specified through the src attribute. The alt attribute provides alternative text describing the fest photograph, while the width attribute sets the image width to 400 pixels. This helps display the event image at the required size.
+Title: College Event Webpage Using Multimedia
 
-The webpage also demonstrates how multimedia content can be included in HTML. The h3 heading Event Song introduces an audio section, where the audio tag is used to include an audio file. The controls attribute adds playback controls so that users can play, pause and adjust the audio. Similarly, the Event Video heading introduces a video section that uses the video tag to display a video file. Its width is set to 400 pixels, and the controls attribute provides options for playing and pausing the video. The audio and video source files are specified using the src attribute. This practical demonstrates how images, audio and video can be included in an HTML webpage to make an event page more interactive and informative.
+Aim: To create a college event webpage using HTML multimedia elements such as images, audio and video.
+
+Theory:
+
+HTML supports multimedia elements that allow developers to add images, audio and videos to webpages. Multimedia makes websites more attractive, informative and interactive. It is commonly used on college websites, event pages, educational platforms and entertainment websites.
+
+The img tag is used to display images on a webpage. The src attribute specifies the location of the image file, while the alt attribute provides alternative text that describes the image. The width attribute can be used to control the displayed width of an image.
+
+The audio tag is used to embed sound files into a webpage. It supports different audio formats depending on browser compatibility. The controls attribute displays audio playback controls such as play, pause and volume.
+
+The video tag is used to embed video files into a webpage. It can display videos directly inside the browser without requiring a separate media player. The controls attribute allows users to play, pause and control the video.
+
+In this practical, an Annual Fest webpage is created using an event photograph, an audio file representing the event song and a video file. These elements demonstrate how multimedia content can be integrated into an HTML webpage.
