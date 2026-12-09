@@ -1,3 +1,17 @@
-The HTML document begins with the DOCTYPE declaration and contains the language attribute, UTF-8 character encoding and page title College Student Portal. An internal CSS section is included inside the style tag to control the appearance of the webpage. The body selector sets Arial as the font and provides a margin of 20 pixels around the content. The nav a selector adds spacing between navigation links and changes their colour to blue. The focus pseudo-class is applied to links, input fields and buttons. It creates a visible orange outline when these elements receive keyboard focus, helping users identify which element they are currently interacting with. The section selector adds vertical spacing between different sections of the webpage.
+Title: Accessible College Student Portal
 
-The body is divided into a header, navigation area, main content and footer using semantic HTML elements. The navigation tag includes aria-label="Main navigation", which provides an accessible description of the navigation area for assistive technologies. The Home section contains an image with descriptive alternative text, helping users who cannot view the image understand its content. The Courses section displays Computer Science, Mathematics and Programming in an unordered list. The Feedback Form uses label tags connected to their respective input fields through matching for and id attributes. This helps users and screen readers identify the purpose of each field. The required attribute makes the name, email and feedback fields compulsory. The footer displays the college name and an All Rights Reserved message. This practical demonstrates how HTML and CSS can be used to create a more accessible and user-friendly webpage.
+Aim: To create an accessible college student portal using semantic HTML, accessibility attributes and CSS styling.
+
+Theory:
+
+Web accessibility refers to designing and developing websites so that people with different abilities can access and use them effectively. An accessible webpage should be easy to understand, navigate and operate using different devices and assistive technologies.
+
+Semantic HTML elements provide meaningful structure to a webpage. The header tag defines the introductory section, the nav tag contains navigation links, the main tag represents the primary content, the section tag groups related information, and the footer tag defines the bottom section.
+
+The aria-label attribute provides an accessible name or description for an element. It is useful when additional information is required to explain the purpose of a navigation section or other interface component.
+
+The alt attribute describes an image for users who cannot view it. Descriptive alternative text helps screen readers communicate the purpose of an image.
+
+The label tag provides a description for form fields. The for attribute of a label should match the id of its corresponding input element. This connection makes the form easier to understand and use. The required attribute indicates that a field must be completed before submission.
+
+CSS can further improve accessibility by making important elements easier to identify. The focus pseudo-class applies styling when an element receives keyboard focus. The outline property can highlight focused links, input fields and buttons, helping users understand which element is currently selected.
