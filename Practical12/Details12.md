@@ -1,3 +1,17 @@
-The HTML document begins with the DOCTYPE declaration and contains the page title Student Profile. Internal CSS is written inside the style tag to demonstrate different types of CSS selectors. The element selector targets the body and applies Arial font, a light blue background, dark text, no default margin and suitable padding. The class selector .profile targets the main profile container and gives it a white background, fixed width of 450 pixels, automatic horizontal margins, padding, a border and rounded corners. The text-align property centres the content inside the profile card. The ID selector #heading targets the main heading and changes its colour to dark blue and font size to 28 pixels. The attribute selector input[type="text"] targets text input fields and adds padding, a blue border and rounded corners.
+Title: Student Profile Using CSS Selectors
 
-The practical also demonstrates combined selectors and CSS specificity. The combined selector .profile p applies styling only to paragraphs located inside the profile container. It changes their font size and text colour. The selector p.skill targets paragraph elements having the skill class and gives them green colour and bold formatting. The button selector styles the Submit button with a blue background, white text, padding and rounded corners. The button:hover pseudo-class changes its background colour when the user moves the pointer over it. In the body, a div element with the profile class acts as the main container. It displays the Student Profile heading, a student photograph, personal details, skills and contact details. A text input field is provided for entering an email address, followed by a Submit button. This practical demonstrates how different CSS selectors can target specific HTML elements and control their appearance.
+Aim: To design a student profile webpage and understand different types of CSS selectors and the concept of specificity.
+
+Theory:
+
+CSS selectors are patterns used to identify HTML elements that need styling. They allow developers to apply different visual properties to specific elements or groups of elements. Different types of selectors provide flexibility when designing webpages.
+
+An element selector targets HTML elements using their tag names. For example, a body selector applies styling to the body element. A class selector begins with a dot and selects elements that contain a particular class name. An ID selector begins with a hash symbol and selects an element having a specific ID.
+
+An attribute selector targets elements based on the presence or value of a particular attribute. For example, input[type="text"] selects input elements whose type is text. A combined or descendant selector targets elements based on their relationship with other elements. For example, .profile p selects paragraph elements located inside an element having the profile class.
+
+CSS specificity determines which style is applied when multiple CSS rules target the same element. In general, ID selectors have higher specificity than class selectors, and class selectors have higher specificity than element selectors. If two rules have the same specificity, the later rule generally takes priority.
+
+The hover pseudo-class is used to change the appearance of an element when the pointer moves over it. Properties such as background-color, border-radius, padding, margin and text-align help create an organised profile card.
+
+In this practical, different selectors are used to style the student's personal details, skills, contact field and submit button.
