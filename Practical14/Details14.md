@@ -1,3 +1,17 @@
-The HTML document starts with the DOCTYPE declaration and contains the title Restaurant Food Menu. Internal CSS is used to design a restaurant menu with multiple food cards. The body uses Arial font, a dark background colour, no default margin and suitable padding. The main heading FOODIE'S CORNER is centre-aligned and displayed in a golden colour with a larger font size. A subtitle is placed below the heading and styled with white text. The .menu class acts as the Flexbox container. The display: flex property arranges the food cards in a flexible layout, while flex-direction: row places them horizontally. The flex-wrap: wrap property allows cards to move onto another line when there is insufficient space. The justify-content: center property centres the cards, align-items: stretch controls their alignment, and gap creates spacing between them.
+Title: Restaurant Food Menu Using Flexbox
 
-Each food item is placed inside a div with the card class. The cards have a white background, fixed width, padding, golden border, rounded corners and centre-aligned text. The flex property allows the cards to adjust their size according to the available space, while max-width prevents them from becoming too wide. The images use width: 100% to occupy the available card width, and object-fit: cover ensures that they fill the image area without stretching. Separate CSS selectors style the food names, descriptions, prices and Order Now buttons. The button:hover selector changes the button colour when the user moves the pointer over it. A media query for screens smaller than 600 pixels changes the menu direction to a column and adjusts the cards to use the available width. The body contains three food cards: Cheese Pizza, Classic Burger and Italian Pasta, each displaying an image, description, price and Order Now button.
+Aim: To design a restaurant food menu using CSS Flexbox and create a responsive layout for different screen sizes.
+
+Theory:
+
+Flexbox, also known as the Flexible Box Layout, is a CSS layout model used to arrange elements inside a container. It makes it easier to align, distribute and organise items in rows or columns. It is particularly useful for creating menus, navigation bars, cards and responsive layouts.
+
+The display: flex property converts an element into a flex container. Its direct child elements become flex items. The flex-direction property determines the direction in which items are arranged. The row value arranges items horizontally, while the column value arranges them vertically.
+
+The flex-wrap property allows items to move onto another line when there is insufficient space in the container. The justify-content property controls the alignment of items along the main axis, while align-items controls their alignment along the cross axis. The gap property adds space between flex items.
+
+The flex property can control how an item grows, shrinks and occupies available space. This helps food cards adjust their dimensions according to the available width.
+
+In a restaurant menu, Flexbox is used to arrange food cards containing images, names, descriptions, prices and order buttons. The object-fit property helps images fit properly inside their containers without distorting their appearance.
+
+A media query is used to change the layout on smaller screens. In this practical, when the screen width is 600 pixels or less, the food cards are arranged vertically instead of horizontally. This makes the menu suitable for mobile devices.
