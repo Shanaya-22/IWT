@@ -1,3 +1,13 @@
-The HTML document begins with the DOCTYPE declaration, which informs the browser that the document is written using HTML5. The HTML tag contains the entire webpage, while the head section provides information about the document that is not directly displayed on the webpage. Inside the head, the title tag sets the browser tab title as Client-Server Demo. The body section contains all the visible content. An h1 tag is used to display the main heading, “Client-Server Architecture,” which introduces the topic of the webpage. The h1 tag represents the most important heading on the page and is generally used for the main title.
+Title: Study of Client-Server Architecture Using HTML
 
-A paragraph is added using the p tag to explain the basic working of client-server architecture. It describes how a client, such as a web browser, sends a request to a server and how the server responds by providing the requested information. An image is also included using the img tag, which displays a picture on the webpage. The src attribute specifies the image location, while the alt attribute provides alternative text if the image cannot be displayed. This practical demonstrates the basic structure of an HTML document and how text and images can be used to create a simple webpage explaining a technical concept.
+Aim:
+
+To understand the basic concept of client-server architecture and create a simple HTML webpage demonstrating how a client sends a request and a server provides a response.
+
+Theory:
+
+Client-server architecture is a model in which two systems communicate with each other over a network. The client is generally a web browser that sends a request to access a webpage or resource. The server receives the request, processes it and sends an appropriate response to the client.
+
+HTML (HyperText Markup Language) is used to structure the webpage. The <h1> tag defines the main heading, the <p> tag displays a paragraph, and the <img> tag is used to insert an image. The src attribute specifies the image location, while the alt attribute provides alternative text if the image cannot be displayed.
+
+This practical demonstrates the basic structure of an HTML document and introduces the communication between a client and a server.
