@@ -1,3 +1,15 @@
-The HTML document starts with the DOCTYPE declaration, followed by the HTML tag with the language attribute set to English. The head section contains the character encoding set to UTF-8, which allows the browser to display different characters correctly, and the title tag sets the webpage title as Personal Profile. The body section contains the actual content displayed to the user. An h1 tag is used to display the student's name, Shanaya, as the main heading. The h2 tag introduces the About Me section, while the paragraph tag provides a short introduction describing the student as a BTech CSE student at Chitkara University.
+Title: Personal Profile Webpage
 
-The webpage also demonstrates the use of text-formatting tags. The bold tag highlights the words BTech CSE, making the course name stand out, while the italic tag gives emphasis to the university name. An h3 tag introduces the Hobbies section, followed by a paragraph mentioning coding, problem-solving and learning new things. Finally, the anchor tag creates a hyperlink labelled My GitHub that takes the user to the GitHub website. The target="_blank" attribute ensures that the link opens in a new browser tab instead of replacing the current webpage. This practical demonstrates how headings, paragraphs, text formatting and hyperlinks can be combined to create a basic personal profile.
+Aim: To create a personal profile webpage using basic HTML elements and formatting tags.
+
+Theory:
+
+HTML (HyperText Markup Language) is the standard markup language used to create and structure webpages. It consists of different tags that define the content and arrangement of information displayed in a browser.
+
+A personal profile webpage is used to present information about an individual, including their name, educational background, interests and hobbies. It helps in understanding how different HTML elements can be combined to create a simple and meaningful webpage.
+
+The h1, h2 and h3 tags are used to create headings of different levels. The h1 tag represents the main heading, while h2 and h3 are used for subheadings. The p tag is used to display paragraphs. The b tag makes text bold, and the i tag displays text in italics.
+
+The a tag is used to create hyperlinks that connect a webpage to another webpage or website. The href attribute specifies the destination of the link. The target attribute can be set to _blank to open the linked webpage in a new browser tab.
+
+In this practical, these HTML elements are used to display a student's introduction, educational details, hobbies and GitHub profile link.
