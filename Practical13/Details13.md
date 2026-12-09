@@ -1,3 +1,17 @@
-The HTML document begins with the DOCTYPE declaration and contains the page title Product Card Design. Internal CSS is used to design a product card that displays an image and product information together. The universal selector (*) applies box-sizing: border-box to all elements. This ensures that the padding and border are included within the specified width and height of an element, making layout calculations easier. The body is styled with Arial font, a light background colour, no default margin and suitable padding. The main heading uses centre alignment, a dark blue-green colour and bottom spacing. The .card class uses display: flex to place the product image and product details side by side. It also defines the card's width, height, background colour, margin, padding, border and rounded corners.
+Title: Product Card Design Using CSS
 
-The product image is styled using the .card img selector, which sets its width and height and gives it rounded corners. The .details class provides spacing around the product information and aligns the text to the left. The product name is displayed using an h2 heading, while a paragraph describes the features and uses of the wireless headphones. The .price class displays the price in green, with a larger font size and bold formatting so that it stands out. The button selector styles the Buy Now button with a blue-green background, white text, padding and rounded corners. The button:hover pseudo-class changes the background colour when the pointer moves over it. In the body, the heading Featured Product is followed by a card containing the product image, name Wireless Headphones, product description, price of ₹2,499 and Buy Now button. This practical demonstrates the use of CSS selectors, Flexbox, spacing, borders and hover effects to create a product display card.
+Aim: To create a product card using CSS properties and the Flexbox layout model.
+
+Theory:
+
+A product card is a small section of a webpage that displays information about a particular product. It is commonly used in online shopping websites to present product details in an organised and attractive manner. A product card generally contains an image, product name, description, price and action button.
+
+CSS is used to style the product card and control the arrangement of its elements. The universal selector selects all HTML elements. It is commonly used to apply general styling throughout a webpage.
+
+The box-sizing property controls how the total width and height of an element are calculated. The border-box value includes the content, padding and border within the specified width and height. This makes it easier to manage element dimensions.
+
+Flexbox is a CSS layout model used to arrange elements inside a container. The display: flex property converts an element into a flex container. It allows items to be aligned and distributed without using complicated positioning methods.
+
+Properties such as width, height, padding, margin, border and border-radius control the size, spacing and shape of the product card. The object-fit property controls how an image fits inside its container. The cursor property can be set to pointer to indicate that a button is clickable.
+
+The hover pseudo-class can be used to change the appearance of the Buy Now button when the user moves the pointer over it. These properties combine to create a structured and visually appealing product card.
