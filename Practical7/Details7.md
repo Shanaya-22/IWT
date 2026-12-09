@@ -1,3 +1,17 @@
-The HTML document begins with the DOCTYPE declaration and contains the head section with the character encoding and title Updated Student Registration Form. The body displays the heading Registration with Validation, followed by a form containing different fields for collecting student details. This practical improves the basic registration form by using HTML validation attributes. The Name field uses the text input type along with the required attribute, which makes the field compulsory. The minlength attribute specifies that the name must contain at least three characters, while maxlength limits it to 30 characters. These restrictions help prevent users from submitting incomplete or excessively long names.
+Title: Student Registration Form with Validation
 
-The Email field uses input type="email", which allows the browser to check whether the entered value follows a valid email format. The Phone field uses the pattern attribute with the expression [0-9]10, which allows exactly ten numerical digits. The title attribute provides a message instructing the user to enter ten digits. The Age field uses input type="number" with a minimum value of 17 and a maximum value of 30, restricting the acceptable age range. The Password field uses input type="password" and minlength="6", requiring at least six characters. The required attribute makes all these fields compulsory. Finally, the Register button submits the form, and the browser checks the specified validation conditions before allowing submission. This practical demonstrates how HTML5 validation can improve the accuracy of information entered into forms without requiring JavaScript.
+Aim: To create a student registration form with HTML validation attributes to ensure that users enter information in the correct format.
+
+Theory:
+
+Form validation is the process of checking information entered by users before accepting or submitting a form. It helps ensure that the information is complete and follows the required format. Validation reduces incorrect entries and improves the accuracy of collected data.
+
+HTML provides several built-in validation attributes that can be applied directly to form elements. The required attribute makes a field compulsory, meaning that the form cannot be submitted if that field is left empty.
+
+The minlength attribute specifies the minimum number of characters allowed in a text field, while maxlength specifies the maximum number of characters. These attributes can be used to control the length of a student's name or password.
+
+The email input type checks whether the entered value follows a standard email address format. The pattern attribute allows developers to define a specific input format using a regular expression. For example, the pattern [0-9]10 can be used to require a ten-digit phone number.
+
+The min and max attributes specify the permitted numerical range. In this practical, they are used to restrict the student's age between 17 and 30 years.
+
+These validation attributes help users enter information correctly and reduce the possibility of incomplete or incorrectly formatted form data.
